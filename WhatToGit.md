@@ -1,6 +1,6 @@
 # TODO / NEEDSWORK / FIXME / XXX markers in git-src
 
-413 lines in total, at HEAD `f7de8145` (v2.55.0-1731-gf7de814569). Collected on 2026-11-23.
+411 lines in total, at HEAD `86e79b27` (v2.55.0-1849-g86e79b2795). Collected on 2026-11-30.
 
 Dates come from `git blame -w` and refer to the last time the line was touched, which is not necessarily when the marker was added.
 
@@ -13,15 +13,15 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 | Marker | Count |
 | --- | --- |
 | TODO | 208 |
-| NEEDSWORK | 127 |
-| FIXME | 38 |
+| NEEDSWORK | 126 |
+| FIXME | 37 |
 | XXX | 41 |
 
 ## Count by top-level directory
 
 | Directory | Count |
 | --- | --- |
-| (root) | 160 |
+| (root) | 158 |
 | builtin | 54 |
 | compat | 8 |
 | contrib | 11 |
@@ -54,7 +54,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 | 2014 | 10 |
 | 2015 | 10 |
 | 2016 | 12 |
-| 2017 | 10 |
+| 2017 | 9 |
 | 2018 | 20 |
 | 2019 | 20 |
 | 2020 | 13 |
@@ -63,12 +63,12 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 | 2023 | 17 |
 | 2024 | 20 |
 | 2025 | 19 |
-| 2026 | 39 |
+| 2026 | 38 |
 
 ## Full listing
 
 <details>
-<summary><b>(root)</b> &mdash; 160 markers</summary>
+<summary><b>(root)</b> &mdash; 158 markers</summary>
 
 `.clang-format` (1)
 
@@ -134,7 +134,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 
 `bundle-uri.c` (1)
 
-- 2025-05-14 `35cb1bb0` [L326](https://github.com/git/git/blob/master/bundle-uri.c#L326)
+- 2025-05-14 `35cb1bb0` [L335](https://github.com/git/git/blob/master/bundle-uri.c#L335)
 
   ```
   /*
@@ -227,7 +227,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 
 `diff-lib.c` (1)
 
-- 2024-04-03 `86829f3f` [L139](https://github.com/git/git/blob/master/diff-lib.c#L139)
+- 2024-04-03 `86829f3f` [L136](https://github.com/git/git/blob/master/diff-lib.c#L136)
 
   ```
   /*
@@ -313,7 +313,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
    */
   ```
 
-- 2019-04-05 `7fbbcb21` [L7435](https://github.com/git/git/blob/master/diff.c#L7435)
+- 2019-04-05 `7fbbcb21` [L7442](https://github.com/git/git/blob/master/diff.c#L7442)
 
   ```
   /*
@@ -743,7 +743,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 
 `grep.c` (2)
 
-- 2020-01-15 `1d1729ca` [L1535](https://github.com/git/git/blob/master/grep.c#L1535)
+- 2020-01-15 `1d1729ca` [L1537](https://github.com/git/git/blob/master/grep.c#L1537)
 
   ```
   /*
@@ -760,7 +760,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
    */
   ```
 
-- 2006-09-17 `83b5d2f5` [L1786](https://github.com/git/git/blob/master/grep.c#L1786)
+- 2006-09-17 `83b5d2f5` [L1788](https://github.com/git/git/blob/master/grep.c#L1788)
 
   ```
   /* NEEDSWORK:
@@ -814,7 +814,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 
 `imap-send.c` (1)
 
-- 2013-01-15 `1efee7ff` [L773](https://github.com/git/git/blob/master/imap-send.c#L773)
+- 2013-01-15 `1efee7ff` [L774](https://github.com/git/git/blob/master/imap-send.c#L774)
 
   ```
   ; /*
@@ -1003,25 +1003,6 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 
 - 2010-11-09 `75ef3f4a` [L631](https://github.com/git/git/blob/master/notes-merge.c#L631) `/* TODO: How to handle multiple merge-bases? */`
 
-`object-file.c` (1)
-
-- 2026-07-10 `48d730a1` [L1576](https://github.com/git/git/blob/master/object-file.c#L1576)
-
-  ```
-  /*
-   * ODB transactions for git-receive-pack(1) eagerly create a
-   * temporary directory and use a different temporary directory
-   * prefix.
-   *
-   * NEEDSWORK: This transaction flag is only used by the "files"
-   * backend to special case temporary directory set up and
-   * handling. Ideally transaction users should not have to care
-   * though. To avoid this, we could eagerly create the temporary
-   * directory and use the same prefix name for all transactions.
-   */
-  ```
-
-
 `object.h` (1)
 
 - 2018-05-15 `14ba97f8` [L14](https://github.com/git/git/blob/master/object.h#L14) `/* TODO: migrate alloc_states to mem-pool? */`
@@ -1114,7 +1095,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 
 `ref-filter.c` (2)
 
-- 2024-09-19 `20652956` [L2441](https://github.com/git/git/blob/master/ref-filter.c#L2441)
+- 2024-09-19 `20652956` [L2442](https://github.com/git/git/blob/master/ref-filter.c#L2442)
 
   ```
   /**
@@ -1125,7 +1106,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
    */
   ```
 
-- 2015-07-07 `68411046` [L2901](https://github.com/git/git/blob/master/ref-filter.c#L2901)
+- 2015-07-07 `68411046` [L2902](https://github.com/git/git/blob/master/ref-filter.c#L2902)
 
   ```
   /*
@@ -1179,7 +1160,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 
 `remote.c` (1)
 
-- 2026-10-05 `86129fdd` [L587](https://github.com/git/git/blob/master/remote.c#L587)
+- 2026-10-05 `86129fdd` [L591](https://github.com/git/git/blob/master/remote.c#L591)
 
   ```
   /*
@@ -1408,7 +1389,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
    */
   ```
 
-- 2017-06-20 `73f192c9` [L2102](https://github.com/git/git/blob/master/setup.c#L2102)
+- 2017-06-20 `73f192c9` [L2104](https://github.com/git/git/blob/master/setup.c#L2104)
 
   ```
   /*
@@ -1450,7 +1431,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
   ```
 
 
-`submodule.c` (7)
+`submodule.c` (6)
 
 - 2021-08-06 `a452128a` [L235](https://github.com/git/git/blob/master/submodule.c#L235)
 
@@ -1478,16 +1459,6 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
   ```
 
 - 2021-09-27 `94b7f156` [L2111](https://github.com/git/git/blob/master/submodule.c#L2111) `/* TODO: determine if this might overwright untracked files */`
-- 2017-03-08 `bf0231c6` [L2627](https://github.com/git/git/blob/master/submodule.c#L2627)
-
-  ```
-  /*
-   * FIXME:
-   * We might have a superproject, but it is harder
-   * to determine.
-   */
-  ```
-
 
 `tree-walk.c` (1)
 
@@ -1608,8 +1579,8 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 
 `Documentation/git-rebase.adoc` (2)
 
-- 2010-08-10 `cd035b1c` [L953](https://github.com/git/git/blob/master/Documentation/git-rebase.adoc#L953) `pick deadbee Implement feature XXX`
-- 2010-08-10 `cd035b1c` [L954](https://github.com/git/git/blob/master/Documentation/git-rebase.adoc#L954) `fixup f1a5c00 Fix to feature XXX`
+- 2010-08-10 `cd035b1c` [L949](https://github.com/git/git/blob/master/Documentation/git-rebase.adoc#L949) `pick deadbee Implement feature XXX`
+- 2010-08-10 `cd035b1c` [L950](https://github.com/git/git/blob/master/Documentation/git-rebase.adoc#L950) `fixup f1a5c00 Fix to feature XXX`
 
 `Documentation/gitprotocol-http.adoc` (6)
 
@@ -1931,7 +1902,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 
 `builtin/ls-remote.c` (1)
 
-- 2024-08-02 `9e89dcb6` [L103](https://github.com/git/git/blob/master/builtin/ls-remote.c#L103)
+- 2024-08-02 `9e89dcb6` [L107](https://github.com/git/git/blob/master/builtin/ls-remote.c#L107)
 
   ```
   /*
@@ -1960,7 +1931,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 
 `builtin/merge.c` (1)
 
-- 2021-09-27 `1b5f3733` [L759](https://github.com/git/git/blob/master/builtin/merge.c#L759) `opts.preserve_ignored = 0; /* FIXME: !overwrite_ignore */`
+- 2021-09-27 `1b5f3733` [L761](https://github.com/git/git/blob/master/builtin/merge.c#L761) `opts.preserve_ignored = 0; /* FIXME: !overwrite_ignore */`
 
 `builtin/mv.c` (1)
 
@@ -2314,7 +2285,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 
 `contrib/completion/git-completion.bash` (6)
 
-- 2013-01-11 `fea16b47` [L592](https://github.com/git/git/blob/master/contrib/completion/git-completion.bash#L592)
+- 2013-01-11 `fea16b47` [L593](https://github.com/git/git/blob/master/contrib/completion/git-completion.bash#L593)
 
   ```
   # XXX does not work when the directory prefix contains a tilde,
@@ -2323,7 +2294,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
   # completion will be used.
   ```
 
-- 2013-01-11 `fea16b47` [L1449](https://github.com/git/git/blob/master/contrib/completion/git-completion.bash#L1449)
+- 2013-01-11 `fea16b47` [L1450](https://github.com/git/git/blob/master/contrib/completion/git-completion.bash#L1450)
 
   ```
   # Try to count non option arguments passed on the command line for the
@@ -2337,15 +2308,15 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
   # __git_count_arguments requires 1 argument: the git command executed.
   ```
 
-- 2013-01-11 `fea16b47` [L1826](https://github.com/git/git/blob/master/contrib/completion/git-completion.bash#L1826) `# XXX should we check for -x option ?`
-- 2013-01-11 `fea16b47` [L2253](https://github.com/git/git/blob/master/contrib/completion/git-completion.bash#L2253)
+- 2013-01-11 `fea16b47` [L1827](https://github.com/git/git/blob/master/contrib/completion/git-completion.bash#L1827) `# XXX should we check for -x option ?`
+- 2013-01-11 `fea16b47` [L2254](https://github.com/git/git/blob/master/contrib/completion/git-completion.bash#L2254)
 
   ```
   # XXX ignore options like --modified and always suggest all cached
   # files.
   ```
 
-- 2023-12-03 `a1fbe26a` [L3470](https://github.com/git/git/blob/master/contrib/completion/git-completion.bash#L3470)
+- 2023-12-03 `a1fbe26a` [L3471](https://github.com/git/git/blob/master/contrib/completion/git-completion.bash#L3471)
 
   ```
   # Since sparse-index is limited to cone-mode, in non-cone-mode the
@@ -2365,7 +2336,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
   # complex.  For now, just punt on all of this...
   ```
 
-- 2021-03-24 `61318078` [L3579](https://github.com/git/git/blob/master/contrib/completion/git-completion.bash#L3579) `# NEEDSWORK: can we somehow unify this with the options in _git_log() `
+- 2021-03-24 `61318078` [L3580](https://github.com/git/git/blob/master/contrib/completion/git-completion.bash#L3580) `# NEEDSWORK: can we somehow unify this with the options in _git_log() `
 
 `contrib/credential/netrc/git-credential-netrc.perl` (1)
 
@@ -2528,7 +2499,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 
 `odb/source-loose.c` (1)
 
-- 2026-06-01 `87af3bb4` [L972](https://github.com/git/git/blob/master/odb/source-loose.c#L972) `/* TODO: this is a known omission that we'll want to address eventuall`
+- 2026-06-01 `87af3bb4` [L1000](https://github.com/git/git/blob/master/odb/source-loose.c#L1000) `/* TODO: this is a known omission that we'll want to address eventuall`
 
 </details>
 
@@ -2873,8 +2844,8 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 
 `t/t0027-auto-crlf.sh` (2)
 
-- 2016-04-25 `67e9bff0` [L582](https://github.com/git/git/blob/master/t/t0027-auto-crlf.sh#L582) `# currently the same as text, eol=XXX`
-- 2016-04-25 `67e9bff0` [L597](https://github.com/git/git/blob/master/t/t0027-auto-crlf.sh#L597) `# text=auto + eol=XXX`
+- 2016-04-25 `67e9bff0` [L585](https://github.com/git/git/blob/master/t/t0027-auto-crlf.sh#L585) `# currently the same as text, eol=XXX`
+- 2016-04-25 `67e9bff0` [L600](https://github.com/git/git/blob/master/t/t0027-auto-crlf.sh#L600) `# text=auto + eol=XXX`
 
 `t/t0080-unit-test-output.sh` (2)
 
@@ -2938,14 +2909,14 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 
 `t/t1092-sparse-checkout-compatibility.sh` (10)
 
-- 2021-07-20 `70569fad` [L613](https://github.com/git/git/blob/master/t/t1092-sparse-checkout-compatibility.sh#L613)
+- 2021-07-20 `70569fad` [L619](https://github.com/git/git/blob/master/t/t1092-sparse-checkout-compatibility.sh#L619)
 
   ```
   # NEEDSWORK: sparse-checkout behaves differently from full-checkout when
   # running this test with 'df-conflict-2' after 'df-conflict-1'.
   ```
 
-- 2022-01-11 `e015d4d9` [L879](https://github.com/git/git/blob/master/t/t1092-sparse-checkout-compatibility.sh#L879)
+- 2022-01-11 `e015d4d9` [L885](https://github.com/git/git/blob/master/t/t1092-sparse-checkout-compatibility.sh#L885)
 
   ```
   # NEEDSWORK: `--remove`, unlike the rest of `update-index`, does not ignore
@@ -2955,7 +2926,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
   # from the index.
   ```
 
-- 2021-09-24 `105e8b01` [L1154](https://github.com/git/git/blob/master/t/t1092-sparse-checkout-compatibility.sh#L1154)
+- 2021-09-24 `105e8b01` [L1160](https://github.com/git/git/blob/master/t/t1092-sparse-checkout-compatibility.sh#L1160)
 
   ```
   # 2. Add the file with conflict markers
@@ -2964,7 +2935,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
   # warn that this is a problematic add.
   ```
 
-- 2021-09-24 `105e8b01` [L1165](https://github.com/git/git/blob/master/t/t1092-sparse-checkout-compatibility.sh#L1165)
+- 2021-09-24 `105e8b01` [L1171](https://github.com/git/git/blob/master/t/t1092-sparse-checkout-compatibility.sh#L1171)
 
   ```
   # 3. Rename the file to another sparse filename and
@@ -2974,14 +2945,14 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
   # existing index entry with the SKIP_WORKTREE bit cleared.
   ```
 
-- 2021-07-14 `e5ca2910` [L1978](https://github.com/git/git/blob/master/t/t1092-sparse-checkout-compatibility.sh#L1978)
+- 2021-07-14 `e5ca2910` [L1984](https://github.com/git/git/blob/master/t/t1092-sparse-checkout-compatibility.sh#L1984)
 
   ```
   # NEEDSWORK: a sparse-checkout behaves differently from a full checkout
   # in this scenario, but it shouldn't.
   ```
 
-- 2021-07-20 `70569fad` [L2013](https://github.com/git/git/blob/master/t/t1092-sparse-checkout-compatibility.sh#L2013)
+- 2021-07-20 `70569fad` [L2019](https://github.com/git/git/blob/master/t/t1092-sparse-checkout-compatibility.sh#L2019)
 
   ```
   # NEEDSWORK: 'git checkout' behaves incorrectly in the case of
@@ -2990,7 +2961,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
   # measure of how it _should_ behave.
   ```
 
-- 2021-07-20 `70569fad` [L2066](https://github.com/git/git/blob/master/t/t1092-sparse-checkout-compatibility.sh#L2066)
+- 2021-07-20 `70569fad` [L2072](https://github.com/git/git/blob/master/t/t1092-sparse-checkout-compatibility.sh#L2072)
 
   ```
   # NEEDSWORK: 'git checkout' behaves incorrectly in the case of
@@ -2999,7 +2970,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
   # measure of how it _should_ behave.
   ```
 
-- 2022-09-22 `7cae7627` [L2269](https://github.com/git/git/blob/master/t/t1092-sparse-checkout-compatibility.sh#L2269)
+- 2022-09-22 `7cae7627` [L2275](https://github.com/git/git/blob/master/t/t1092-sparse-checkout-compatibility.sh#L2275)
 
   ```
   	ensure_not_expanded grep --cached a -- "deep/*"
@@ -3019,7 +2990,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
   	git grep --cached --recurse-submodules a -- "*/folder1/*" &&
   ```
 
-- 2022-09-22 `7cae7627` [L2284](https://github.com/git/git/blob/master/t/t1092-sparse-checkout-compatibility.sh#L2284)
+- 2022-09-22 `7cae7627` [L2290](https://github.com/git/git/blob/master/t/t1092-sparse-checkout-compatibility.sh#L2290)
 
   ```
   # NEEDSWORK: this test is not actually testing the code. The design purpose
@@ -3030,7 +3001,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
   # we don't have the ideal test environment yet.
   ```
 
-- 2023-08-11 `4723ae10` [L2501](https://github.com/git/git/blob/master/t/t1092-sparse-checkout-compatibility.sh#L2501)
+- 2023-08-11 `4723ae10` [L2507](https://github.com/git/git/blob/master/t/t1092-sparse-checkout-compatibility.sh#L2507)
 
   ```
   # NEEDSWORK: The 'diff --check' test is left as 'test_expect_failure' due
