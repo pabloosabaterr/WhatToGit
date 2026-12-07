@@ -1,6 +1,6 @@
 # TODO / NEEDSWORK / FIXME / XXX markers in git-src
 
-411 lines in total, at HEAD `86e79b27` (v2.55.0-1849-g86e79b2795). Collected on 2026-11-30.
+412 lines in total, at HEAD `2fbb4866` (v2.55.0-1877-g2fbb48669f). Collected on 2026-12-07.
 
 Dates come from `git blame -w` and refer to the last time the line was touched, which is not necessarily when the marker was added.
 
@@ -12,7 +12,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 
 | Marker | Count |
 | --- | --- |
-| TODO | 208 |
+| TODO | 209 |
 | NEEDSWORK | 126 |
 | FIXME | 37 |
 | XXX | 41 |
@@ -33,7 +33,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 | perl | 9 |
 | po | 22 |
 | refs | 5 |
-| t | 104 |
+| t | 105 |
 | templates | 4 |
 | tools | 3 |
 | trace2 | 1 |
@@ -63,7 +63,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 | 2023 | 17 |
 | 2024 | 20 |
 | 2025 | 19 |
-| 2026 | 38 |
+| 2026 | 39 |
 
 ## Full listing
 
@@ -87,8 +87,8 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 
 `Makefile` (2)
 
-- 2022-05-26 `b9832f7e` [L3217](https://github.com/git/git/blob/master/Makefile#L3217) `### TODO FIXME: Translating everything in these files is a bad`
-- 2025-04-23 `04a13ed8` [L3492](https://github.com/git/git/blob/master/Makefile#L3492) `# TODO: deprecate 'hdr-check' in lieu of 'check-headers' in Git 2.51+`
+- 2022-05-26 `b9832f7e` [L3218](https://github.com/git/git/blob/master/Makefile#L3218) `### TODO FIXME: Translating everything in these files is a bad`
+- 2025-04-23 `04a13ed8` [L3493](https://github.com/git/git/blob/master/Makefile#L3493) `# TODO: deprecate 'hdr-check' in lieu of 'check-headers' in Git 2.51+`
 
 `apply.c` (3)
 
@@ -454,7 +454,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 
 `git-cvsexportcommit.perl` (1)
 
-- 2006-01-06 `576cfc86` [L299](https://github.com/git/git/blob/master/git-cvsexportcommit.perl#L299) `# TODO:we need to handle removed in cvs`
+- 2006-01-06 `576cfc86` [L301](https://github.com/git/git/blob/master/git-cvsexportcommit.perl#L301) `# TODO:we need to handle removed in cvs`
 
 `git-cvsimport.perl` (1)
 
@@ -1175,8 +1175,8 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 
 `remote.h` (2)
 
-- 2022-05-16 `1d04e719` [L465](https://github.com/git/git/blob/master/remote.h#L465) `* NEEDSWORK: This works incorrectly on the domain and protocol part.`
-- 2022-05-16 `1d04e719` [L475](https://github.com/git/git/blob/master/remote.h#L475) `* NEEDSWORK: Given how chop_last_dir() works, this function is broken`
+- 2022-05-16 `1d04e719` [L467](https://github.com/git/git/blob/master/remote.h#L467) `* NEEDSWORK: This works incorrectly on the domain and protocol part.`
+- 2022-05-16 `1d04e719` [L477](https://github.com/git/git/blob/master/remote.h#L477) `* NEEDSWORK: Given how chop_last_dir() works, this function is broken`
 
 `repack-promisor.c` (2)
 
@@ -1333,7 +1333,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 
 `sequencer.c` (4)
 
-- 2020-11-02 `14c4586c` [L792](https://github.com/git/git/blob/master/sequencer.c#L792)
+- 2020-11-02 `14c4586c` [L791](https://github.com/git/git/blob/master/sequencer.c#L791)
 
   ```
   /*
@@ -1346,8 +1346,8 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
    */
   ```
 
-- 2021-09-27 `1b5f3733` [L4167](https://github.com/git/git/blob/master/sequencer.c#L4167) `unpack_tree_opts.preserve_ignored = 0; /* FIXME: !overwrite_ignore */`
-- 2020-11-02 `14c4586c` [L4461](https://github.com/git/git/blob/master/sequencer.c#L4461)
+- 2021-09-27 `1b5f3733` [L4166](https://github.com/git/git/blob/master/sequencer.c#L4166) `unpack_tree_opts.preserve_ignored = 0; /* FIXME: !overwrite_ignore */`
+- 2020-11-02 `14c4586c` [L4460](https://github.com/git/git/blob/master/sequencer.c#L4460)
 
   ```
   /*
@@ -1358,7 +1358,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
    */
   ```
 
-- 2026-07-15 `42554b78` [L5115](https://github.com/git/git/blob/master/sequencer.c#L5115)
+- 2026-07-15 `42554b78` [L5114](https://github.com/git/git/blob/master/sequencer.c#L5114)
 
   ```
   /*
@@ -1519,7 +1519,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 
 `utf8.c` (2)
 
-- 2022-12-01 `937b71cc` [L230](https://github.com/git/git/blob/master/utf8.c#L230)
+- 2022-12-01 `937b71cc` [L251](https://github.com/git/git/blob/master/utf8.c#L251)
 
   ```
   /*
@@ -1528,7 +1528,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
    */
   ```
 
-- 2013-03-07 `6cd3c053` [L685](https://github.com/git/git/blob/master/utf8.c#L685)
+- 2013-03-07 `6cd3c053` [L707](https://github.com/git/git/blob/master/utf8.c#L707)
 
   ```
   /*
@@ -2753,7 +2753,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 </details>
 
 <details>
-<summary><b>t</b> &mdash; 104 markers</summary>
+<summary><b>t</b> &mdash; 105 markers</summary>
 
 `t/helper/test-chmtime.c` (1)
 
@@ -3338,6 +3338,19 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 
 - 2023-11-09 `e137fe3b` [L106](https://github.com/git/git/blob/master/t/unit-tests/test-lib.c#L106) `vprintf(format, ap); /* TODO: handle newlines */`
 - 2023-11-09 `e137fe3b` [L244](https://github.com/git/git/blob/master/t/unit-tests/test-lib.c#L244) `printf(" # TODO");`
+
+`t/unit-tests/u-utf8-width.c` (1)
+
+- 2026-11-25 `fd7cb3e6` [L6](https://github.com/git/git/blob/master/t/unit-tests/u-utf8-width.c#L6)
+
+  ```
+  /*
+   * TODO: When the interfaces of utf8_strwidth and utf8_strnwidth are fixed to
+   * return `size_t`, cl_assert_equal_u must be used instead of
+   * cl_assert_equal_i, for the tests.
+   */
+  ```
+
 
 </details>
 
