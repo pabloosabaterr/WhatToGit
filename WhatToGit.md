@@ -1,6 +1,6 @@
 # TODO / NEEDSWORK / FIXME / XXX markers in git-src
 
-412 lines in total, at HEAD `2fbb4866` (v2.55.0-1877-g2fbb48669f). Collected on 2026-12-07.
+412 lines in total, at HEAD `effcdde3` (v2.55.0-1927-geffcdde351). Collected on 2026-12-14.
 
 Dates come from `git blame -w` and refer to the last time the line was touched, which is not necessarily when the marker was added.
 
@@ -104,8 +104,8 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
    */
   ```
 
-- 2016-04-22 `13b5af22` [L3418](https://github.com/git/git/blob/master/apply.c#L3418) `/* XXX read_sha1_file NUL-terminates */`
-- 2016-04-22 `13b5af22` [L3621](https://github.com/git/git/blob/master/apply.c#L3621)
+- 2016-04-22 `13b5af22` [L3440](https://github.com/git/git/blob/master/apply.c#L3440) `/* XXX read_sha1_file NUL-terminates */`
+- 2016-04-22 `13b5af22` [L3643](https://github.com/git/git/blob/master/apply.c#L3643)
 
   ```
   /*
@@ -1076,7 +1076,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 
 `read-cache.c` (4)
 
-- 2022-09-28 `4a6ed30f` [L1868](https://github.com/git/git/blob/master/read-cache.c#L1868)
+- 2022-09-28 `4a6ed30f` [L1870](https://github.com/git/git/blob/master/read-cache.c#L1870)
 
   ```
   /*
@@ -1089,9 +1089,9 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
    */
   ```
 
-- 2018-10-10 `77ff1127` [L2284](https://github.com/git/git/blob/master/read-cache.c#L2284) `/* TODO: does creating more threads than cores help? */`
-- 2021-04-01 `0c18c059` [L2557](https://github.com/git/git/blob/master/read-cache.c#L2557) `/* TODO: audit for interaction with sparse-index. */`
-- 2023-05-16 `1a40e7be` [L3908](https://github.com/git/git/blob/master/read-cache.c#L3908) `/* TODO: audit for interaction with sparse-index. */`
+- 2018-10-10 `77ff1127` [L2286](https://github.com/git/git/blob/master/read-cache.c#L2286) `/* TODO: does creating more threads than cores help? */`
+- 2021-04-01 `0c18c059` [L2559](https://github.com/git/git/blob/master/read-cache.c#L2559) `/* TODO: audit for interaction with sparse-index. */`
+- 2023-05-16 `1a40e7be` [L3910](https://github.com/git/git/blob/master/read-cache.c#L3910) `/* TODO: audit for interaction with sparse-index. */`
 
 `ref-filter.c` (2)
 
@@ -1146,7 +1146,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 
 `remote-curl.c` (1)
 
-- 2018-03-15 `a4d78ce2` [L495](https://github.com/git/git/blob/master/remote-curl.c#L495)
+- 2018-03-15 `a4d78ce2` [L503](https://github.com/git/git/blob/master/remote-curl.c#L503)
 
   ```
   /*
@@ -1655,7 +1655,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 
 `builtin/config.c` (1)
 
-- 2011-01-30 `b09c53a3` [L558](https://github.com/git/git/blob/master/builtin/config.c#L558)
+- 2011-01-30 `b09c53a3` [L563](https://github.com/git/git/blob/master/builtin/config.c#L563)
 
   ```
   /*
@@ -2117,7 +2117,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 
 `builtin/submodule--helper.c` (7)
 
-- 2018-05-10 `fc1b9243` [L365](https://github.com/git/git/blob/master/builtin/submodule--helper.c#L365)
+- 2018-05-10 `fc1b9243` [L366](https://github.com/git/git/blob/master/builtin/submodule--helper.c#L366)
 
   ```
   /*
@@ -2128,7 +2128,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
    */
   ```
 
-- 2017-03-17 `1f8d7115` [L597](https://github.com/git/git/blob/master/builtin/submodule--helper.c#L597)
+- 2017-03-17 `1f8d7115` [L598](https://github.com/git/git/blob/master/builtin/submodule--helper.c#L598)
 
   ```
   /*
@@ -2139,7 +2139,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
    */
   ```
 
-- 2025-11-15 `dd8e8c78` [L2141](https://github.com/git/git/blob/master/builtin/submodule--helper.c#L2141)
+- 2025-11-15 `dd8e8c78` [L2142](https://github.com/git/git/blob/master/builtin/submodule--helper.c#L2142)
 
   ```
   /*
@@ -2148,7 +2148,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
    */
   ```
 
-- 2024-03-26 `e8d06089` [L2980](https://github.com/git/git/blob/master/builtin/submodule--helper.c#L2980)
+- 2024-03-26 `e8d06089` [L2981](https://github.com/git/git/blob/master/builtin/submodule--helper.c#L2981)
 
   ```
   /*
@@ -2159,7 +2159,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
    */
   ```
 
-- 2021-08-06 `a452128a` [L3598](https://github.com/git/git/blob/master/builtin/submodule--helper.c#L3598)
+- 2021-08-06 `a452128a` [L3604](https://github.com/git/git/blob/master/builtin/submodule--helper.c#L3604)
 
   ```
   /*
@@ -2168,7 +2168,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
    */
   ```
 
-- 2021-08-06 `a452128a` [L3602](https://github.com/git/git/blob/master/builtin/submodule--helper.c#L3602)
+- 2021-08-06 `a452128a` [L3608](https://github.com/git/git/blob/master/builtin/submodule--helper.c#L3608)
 
   ```
   /*
@@ -2179,7 +2179,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
    */
   ```
 
-- 2021-08-10 `a6226fd7` [L3644](https://github.com/git/git/blob/master/builtin/submodule--helper.c#L3644) `/* TODO: audit for interaction with sparse-index. */`
+- 2021-08-10 `a6226fd7` [L3650](https://github.com/git/git/blob/master/builtin/submodule--helper.c#L3650) `/* TODO: audit for interaction with sparse-index. */`
 
 </details>
 
@@ -3223,7 +3223,7 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 
 - 2018-08-08 `65799fbc` [L992](https://github.com/git/git/blob/master/t/t7406-submodule-update.sh#L992) `sed "s/$H/XXX/" out >expect &&`
 - 2018-08-08 `65799fbc` [L1002](https://github.com/git/git/blob/master/t/t7406-submodule-update.sh#L1002) `sed "s/$H2/XXX/" out >actual &&`
-- 2022-06-30 `8fc36c39` [L1152](https://github.com/git/git/blob/master/t/t7406-submodule-update.sh#L1152)
+- 2022-06-30 `8fc36c39` [L1172](https://github.com/git/git/blob/master/t/t7406-submodule-update.sh#L1172)
 
   ```
   # NEEDSWORK: Clean up the tests so that we can reuse the test setup.
@@ -3318,11 +3318,11 @@ This file is generated. Run `deno task report` to rebuild it; do not edit it by 
 
 `t/test-lib.sh` (5)
 
-- 2022-07-28 `46fb057a` [L817](https://github.com/git/git/blob/master/t/test-lib.sh#L817) `say_color warn "# faked up failures as TODO & now exiting with 0 due t`
-- 2022-07-28 `46fb057a` [L826](https://github.com/git/git/blob/master/t/test-lib.sh#L826) `pfx="# TODO induced breakage (--invert-exit-code):"`
-- 2022-07-28 `6d00680d` [L851](https://github.com/git/git/blob/master/t/test-lib.sh#L851) `say_color error "ok $test_count - $1 # TODO known breakage vanished"`
-- 2022-07-28 `6d00680d` [L857](https://github.com/git/git/blob/master/t/test-lib.sh#L857) `say_color warn "not ok $test_count - $1 # TODO known breakage"`
-- 2026-02-20 `68ac70b6` [L1792](https://github.com/git/git/blob/master/t/test-lib.sh#L1792)
+- 2022-07-28 `46fb057a` [L833](https://github.com/git/git/blob/master/t/test-lib.sh#L833) `say_color warn "# faked up failures as TODO & now exiting with 0 due t`
+- 2022-07-28 `46fb057a` [L842](https://github.com/git/git/blob/master/t/test-lib.sh#L842) `pfx="# TODO induced breakage (--invert-exit-code):"`
+- 2022-07-28 `6d00680d` [L867](https://github.com/git/git/blob/master/t/test-lib.sh#L867) `say_color error "ok $test_count - $1 # TODO known breakage vanished"`
+- 2022-07-28 `6d00680d` [L873](https://github.com/git/git/blob/master/t/test-lib.sh#L873) `say_color warn "not ok $test_count - $1 # TODO known breakage"`
+- 2026-02-20 `68ac70b6` [L1891](https://github.com/git/git/blob/master/t/test-lib.sh#L1891)
 
   ```
   # We require Git to be built with iconv support, and we require the
